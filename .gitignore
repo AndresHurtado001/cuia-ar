@@ -1,0 +1,34 @@
+# Entornos virtuales
+venv/
+venv-*/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Modelos grandes que se descargan con scripts/download_models.sh
+dnn/face_recognition_sface_2021dec.onnx
+dnn/res10_300x300_ssd_iter_140000.caffemodel
+dnn/deploy.prototxt
+
+# Modelos 3D pesados (no versionados)
+media/cosa.glb
+media/robos.glb
+
+# Base de datos de caras (datos personales)
+src/known_faces/database.json
+
+# Calibración local de la cámara
+camara.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+*Zone.Identifier

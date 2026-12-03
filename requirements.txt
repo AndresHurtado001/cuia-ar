@@ -1,0 +1,14 @@
+# Dependencias del núcleo
+opencv-python>=4.9
+numpy>=1.24
+mediapipe>=0.10.14
+SpeechRecognition>=3.10
+PyAudio>=0.2.13
+
+# Render 3D / AR
+pygfx>=0.5
+pylinalg>=0.3
+rendercanvas>=0.3
+
+# Reconocimiento de voz offline (opcional, pesado: instala PyTorch)
+# openai-whisper>=20231117
